@@ -1,0 +1,27 @@
+### 1. Add a Booking (POST)
+POST http://localhost:8080/api/bookings/add
+Content-Type: application/json
+
+{
+  "bookingId": 101,
+  "name": "Rahul",
+  "date": "2026-03-11",
+  "status": "Confirmed",
+  "amount": 2500.0
+}
+
+###
+
+### 2. View All Bookings (GET)
+GET http://localhost:8080/api/bookings
+
+###
+
+### 3. View Booking By ID (GET)
+GET http://localhost:8080/api/bookings/101
+
+###
+
+### 4. Delete Booking (DELETE)
+DELETE http://localhost:8080/api/bookings/delete/101
+
